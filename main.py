@@ -2,6 +2,7 @@
 
 from user import user_details
 from interview import ans,grade
+from results import save
 
 
 
@@ -18,11 +19,12 @@ print(f"Type of interview:{itype.title()}")
 if con_start.lower()=="yes":
     score=ans(itype)
     gr=grade(score)
+    save(name, domain, score, gr)
     print("Score:",score)
     print(gr)
+    print("Interview Completed Your scores are Stored")
 else:
     print("Let's continue Later")
 
 
 
-print("Interview Completed Your scores are Stored")

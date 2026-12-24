@@ -24,7 +24,7 @@ def user_details():
     domain=cannot_empty("Enter your domain:")
     level=cannot_empty("Enter the complexity level of the interview:")
     itype=onlybt("Enter the type of interview(Behavioural/technical):")
-    con_start=input("Enter yes to start the interview:")
+    con_start=input("Enter yes to start the interview :")
 
     return name,domain,level,itype,con_start
 

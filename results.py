@@ -17,3 +17,9 @@ def save(name,domain,score,gr):
 
     with open (file,"w") as f:
         json.dump(data,f,indent=2)
+
+
+def show():
+     with open(file,"r") as f:
+          res=json.load(f)
+          return res

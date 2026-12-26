@@ -1,7 +1,12 @@
+import json
 from Question import Question 
 
+with open("question.json","r") as file:
+    data=json.load(file)
 
-q1=Question("What is Python","Easy","SDE","Technical")
-q2=Question("Why python is a interpreted language","Medium","SDE","Technical")
-q3=Question("Tell me about yourself","Easy","SDE","Behavioral")
-q_b=[q1,q2,q3]
+q_b=[]
+for q in data["questions"]:
+    obj=Question(q["qid"],q["question"],q["difficulty"],q["domain"],q["roundType"],q["expected_concepts"])
+
+
+    q_b.append(obj)

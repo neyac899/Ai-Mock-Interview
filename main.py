@@ -1,4 +1,4 @@
-from interview import Session
+from session import Session
 
 
 
@@ -16,5 +16,6 @@ roundt=input("Enter Behavioral/Technical:")
 sess=Session(name,domain,diff,roundt)
 sess.disq()
 sess.ans()
-print(sess.answer)
+
+
 

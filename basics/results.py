@@ -3,16 +3,18 @@ import os
 from datetime import date
 
 
-file= "storage.json"
+from pathlib import Path
+
+file = Path(__file__).parent / "storage.json"
 
 
-def save(name,domain,score,gr):
+def save(name,domain,diff,roundt,ans):
     data=[]
     if os.path.exists(file):
         with open(file) as f:
             data=json.load(f)
 
-    data.append({"Name:":name,"Domain:":domain,"Score:":score,"Grade:":gr,"Date:":str(date.today())})
+    data.append({"Name:":name,"Domain:":domain,"diffculty:":diff,"Round Type:":roundt,"Score":ans,"Date:":str(date.today())})
 
 
     with open (file,"w") as f:

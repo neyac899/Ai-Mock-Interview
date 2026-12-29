@@ -1,4 +1,5 @@
 from session import Session
+from results import save,show
 
 
 
@@ -15,7 +16,9 @@ roundt=input("Enter Behavioral/Technical:")
 
 sess=Session(name,domain,diff,roundt)
 sess.disq()
-sess.ans()
+ans=sess.ans()
+save(name,domain,diff,roundt,ans)
+print(show())
 
 
 

@@ -17,8 +17,7 @@ class evaluator:
             score=0
         else:
             score=matched/total*10
-            
-        return {"score":score}
+        return score
         
 
     

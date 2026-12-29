@@ -18,13 +18,15 @@ class Session:
     def ans(self):
         
         ev1=evaluator()
-        print(len(self.selq))
+        self.tscore=0
+        print("Total Number Questions will be asked are :",len(self.selq))
         for i in self.selq:
             an=input(i.q+"\n")
-            self.answer.append({"Question":i,"Answer":an})
+            self.answer.append({"Question":i.q,"Answer":an})
 
             result=ev1.chck(i,an)
-            print(result)
+            self.tscore+=result
+        return self.tscore
 
 
 

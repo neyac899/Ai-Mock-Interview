@@ -1,7 +1,10 @@
 import json
 from Question import Question 
+from pathlib import Path
 
-with open("question.json","r") as file:
+file_path = Path(__file__).parent / "question.json"
+
+with open(file_path,"r") as file:
     data=json.load(file)
 
 q_b=[]
